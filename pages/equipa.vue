@@ -55,7 +55,10 @@ function getConselhoFiscalPosition(index) {
   <LandingContainer>
     <CmsManagedPageHeader page-slug="equipa" fallback-title="Equipa 2026/2027" fallback-description="Órgãos sociais, equipa técnica e plantel do G.D.C.S.S. Castelões" />
 
-    <section class="mt-12 w-full">
+    <section
+      v-if="assembleiaGeral.length || direcao.length || conselhoFiscal.length"
+      class="mt-12 w-full"
+    >
       <div class="mb-12 text-center">
         <span
           class="text-sm font-semibold uppercase tracking-[0.25em] text-primary-700"
@@ -64,7 +67,7 @@ function getConselhoFiscalPosition(index) {
         </span>
       </div>
 
-      <section class="w-full">
+      <section v-if="assembleiaGeral.length" class="w-full">
         <h2 class="mb-6 text-center text-2xl font-bold text-neutral-900">
           {{ cmsValue('assembly-title','title','Assembleia Geral').value }}
         </h2>
@@ -95,7 +98,7 @@ function getConselhoFiscalPosition(index) {
         </div>
       </section>
 
-      <section class="mt-16 w-full">
+      <section v-if="direcao.length" class="mt-16 w-full">
         <h2 class="mb-6 text-center text-2xl font-bold text-neutral-900">
           {{ cmsValue('board-title','title','Direção').value }}
         </h2>
@@ -126,7 +129,7 @@ function getConselhoFiscalPosition(index) {
         </div>
       </section>
 
-      <section class="mt-16 w-full">
+      <section v-if="conselhoFiscal.length" class="mt-16 w-full">
         <h2 class="mb-6 text-center text-2xl font-bold text-neutral-900">
           {{ cmsValue('fiscal-title','title','Conselho Fiscal').value }}
         </h2>
@@ -159,7 +162,10 @@ function getConselhoFiscalPosition(index) {
       </section>
     </section>
 
-    <section class="mt-20 mb-16 w-full">
+    <section
+      v-if="equipaTecnicaVisivel.length || plantelVisivel.length"
+      class="mt-20 mb-16 w-full"
+    >
       <div class="mb-12 text-center">
         <span
           class="text-sm font-semibold uppercase tracking-[0.25em] text-primary-700"
@@ -168,7 +174,7 @@ function getConselhoFiscalPosition(index) {
         </span>
       </div>
 
-      <section id="equipa-tecnica" class="w-full scroll-mt-28">
+      <section v-if="equipaTecnicaVisivel.length" id="equipa-tecnica" class="w-full scroll-mt-28">
         <h2 class="mb-6 text-center text-2xl font-bold text-neutral-900">
           {{ cmsValue('staff-title','title','Equipa Técnica').value }}
         </h2>
@@ -194,7 +200,11 @@ function getConselhoFiscalPosition(index) {
         </div>
       </section>
 
-      <section id="plantel" class="mt-16 w-full scroll-mt-28">
+      <section
+        v-if="plantelVisivel.length"
+        id="plantel"
+        class="mt-16 w-full scroll-mt-28"
+      >
         <h2 class="mb-6 text-center text-2xl font-bold text-neutral-900">
           {{ cmsValue('squad-title','title','Plantel').value }}
         </h2>
