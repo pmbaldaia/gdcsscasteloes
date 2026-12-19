@@ -1,4 +1,4 @@
-import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import { defineComponent, inject, computed, openBlock, createElementBlock, mergeProps, renderSlot, createCommentVNode, watch, toRef, isRef, hasInjectionContext, getCurrentInstance, createElementVNode, ref, getCurrentScope, shallowRef, provide, cloneVNode, h, defineAsyncComponent, unref, shallowReactive, useSSRContext, createApp, isVNode, withCtx, createVNode, onErrorCaptured, onServerPrefetch, resolveDynamicComponent, reactive, effectScope, Suspense, nextTick, Fragment, isReadonly, toRaw, isShallow, isReactive } from 'vue';
+import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import { defineComponent, inject, computed, openBlock, createElementBlock, mergeProps, renderSlot, createCommentVNode, toRef, isRef, watch, hasInjectionContext, getCurrentInstance, createElementVNode, ref, getCurrentScope, shallowRef, provide, cloneVNode, h, defineAsyncComponent, unref, shallowReactive, useSSRContext, createApp, isVNode, withCtx, createVNode, onErrorCaptured, onServerPrefetch, resolveDynamicComponent, reactive, effectScope, Suspense, nextTick, Fragment, isReadonly, toRaw, isShallow, isReactive } from 'vue';
 import { c as createError$1, p as publicAssetsURL, o as parseURL, h as encodePath, q as decodePath, t as hasProtocol, v as isScriptProtocol, w as joinURL, x as withQuery, y as klona, z as sanitizeStatusCode, A as getRequestHeader, B as destr, C as isEqual, D as setCookie, E as getCookie, F as deleteCookie, $ as $fetch$1, G as baseURL, H as defu, I as createHooks } from '../nitro/nitro.mjs';
 import { setActivePinia, createPinia, shouldHydrate } from 'pinia';
 import { useRoute as useRoute$1, RouterView, START_LOCATION, createMemoryHistory, createRouter } from 'vue-router';
@@ -1004,37 +1004,37 @@ const _routes = [
     name: "index",
     path: "/",
     meta: __nuxt_page_meta$B || {},
-    component: () => import('./index-DnwcJ3W9.mjs')
+    component: () => import('./index-DBNmZjVZ.mjs')
   },
   {
     name: "sobre",
     path: "/sobre",
     meta: __nuxt_page_meta$A || {},
-    component: () => import('./sobre-BaQwY4nN.mjs')
+    component: () => import('./sobre-BU1UHVWh.mjs')
   },
   {
     name: "equipa",
     path: "/equipa",
     meta: __nuxt_page_meta$z || {},
-    component: () => import('./equipa-FAQ8EAOP.mjs')
+    component: () => import('./equipa-CrPgblXV.mjs')
   },
   {
     name: "galeria",
     path: "/galeria",
     meta: __nuxt_page_meta$y || {},
-    component: () => import('./galeria-0kgl_Dc1.mjs')
+    component: () => import('./galeria-DUgCdvld.mjs')
   },
   {
     name: "all",
     path: "/:all(.*)*",
     meta: __nuxt_page_meta$x || {},
-    component: () => import('./_...all_-DQQbZg2D.mjs')
+    component: () => import('./_...all_-AR1HwK3A.mjs')
   },
   {
     name: "contacto",
     path: "/contacto",
     meta: __nuxt_page_meta$w || {},
-    component: () => import('./contacto-11tYymwO.mjs')
+    component: () => import('./contacto-u68u2aow.mjs')
   },
   {
     name: "auth-login",
@@ -1046,7 +1046,7 @@ const _routes = [
     name: "calendario",
     path: "/calendario",
     meta: __nuxt_page_meta$u || {},
-    component: () => import('./calendario-Bqs90k5I.mjs')
+    component: () => import('./calendario-STxGCGya.mjs')
   },
   {
     name: "manutencao",
@@ -1058,175 +1058,175 @@ const _routes = [
     name: "admin",
     path: "/admin",
     meta: __nuxt_page_meta$s || {},
-    component: () => import('./index-C2HUUUMO.mjs')
+    component: () => import('./index-DFYVvRvX.mjs')
   },
   {
     name: "admin-jogos",
     path: "/admin/jogos",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./jogos-DE2HEe2f.mjs')
+    component: () => import('./jogos-CIMVVaXs.mjs')
   },
   {
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$q || {},
-    component: () => import('./login-B9CWtUF6.mjs')
+    component: () => import('./login-B5WB73aU.mjs')
   },
   {
     name: "admin-media",
     path: "/admin/media",
     meta: __nuxt_page_meta$p || {},
-    component: () => import('./media-C-COtLqQ.mjs')
+    component: () => import('./media-BbDBjLw8.mjs')
   },
   {
     name: "admin-menus",
     path: "/admin/menus",
     meta: __nuxt_page_meta$o || {},
-    component: () => import('./menus-CHepRuid.mjs')
+    component: () => import('./menus-C7dYnMkf.mjs')
   },
   {
     name: "admin-blocos",
     path: "/admin/blocos",
     meta: __nuxt_page_meta$n || {},
-    component: () => import('./blocos-Bhdp1HKS.mjs')
+    component: () => import('./blocos-DQ__QRWa.mjs')
   },
   {
     name: "admin-perfil",
     path: "/admin/perfil",
     meta: __nuxt_page_meta$m || {},
-    component: () => import('./perfil-CU5LIMw9.mjs')
+    component: () => import('./perfil-CjSGwFru.mjs')
   },
   {
     name: "admin-socios",
     path: "/admin/socios",
     meta: __nuxt_page_meta$l || {},
-    component: () => import('./socios-DL6BxW9G.mjs')
+    component: () => import('./socios-mcxWPvC1.mjs')
   },
   {
     name: "admin-direcao",
     path: "/admin/direcao",
     meta: __nuxt_page_meta$k || {},
-    component: () => import('./direcao-DdObEDmd.mjs')
+    component: () => import('./direcao-WtrGIblc.mjs')
   },
   {
     name: "admin-equipas",
     path: "/admin/equipas",
     meta: __nuxt_page_meta$j || {},
-    component: () => import('./equipas-qjSSZRPN.mjs')
+    component: () => import('./equipas-B1zwVzgR.mjs')
   },
   {
     name: "admin-eventos",
     path: "/admin/eventos",
     meta: __nuxt_page_meta$i || {},
-    component: () => import('./eventos-C5iItAWE.mjs')
+    component: () => import('./eventos-Dkvjg0--.mjs')
   },
   {
     name: "admin-galeria",
     path: "/admin/galeria",
     meta: __nuxt_page_meta$h || {},
-    component: () => import('./galeria-yiWyU2Df.mjs')
+    component: () => import('./galeria-Brkshxao.mjs')
   },
   {
     name: "admin-paginas",
     path: "/admin/paginas",
     meta: __nuxt_page_meta$g || {},
-    component: () => import('./paginas-CI34V9JY.mjs')
+    component: () => import('./paginas-BjCm-93k.mjs')
   },
   {
     name: "admin-plantel",
     path: "/admin/plantel",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./plantel-G50Y0Hkg.mjs')
+    component: () => import('./plantel-C2EynShP.mjs')
   },
   {
     name: "auth-register",
     path: "/auth/register",
     meta: __nuxt_page_meta$e || {},
-    component: () => import('./register-BfsydmWz.mjs')
+    component: () => import('./register-BjP3LEZs.mjs')
   },
   {
     name: "eventos",
     path: "/eventos",
     meta: __nuxt_page_meta$d || {},
-    component: () => import('./index-NHxdGb9l.mjs')
+    component: () => import('./index-CUZeQzck.mjs')
   },
   {
     name: "oportunidades",
     path: "/oportunidades",
     meta: __nuxt_page_meta$c || {},
-    component: () => import('./oportunidades-CENkoNYe.mjs')
+    component: () => import('./oportunidades-z8KgwQfQ.mjs')
   },
   {
     name: "admin-pesquisa",
     path: "/admin/pesquisa",
     meta: __nuxt_page_meta$b || {},
-    component: () => import('./pesquisa-D6hzE_ZC.mjs')
+    component: () => import('./pesquisa-DsQ5l0sH.mjs')
   },
   {
     name: "eventos-slug",
     path: "/eventos/:slug()",
     meta: __nuxt_page_meta$a || {},
-    component: () => import('./_slug_-DhbMf3QC.mjs')
+    component: () => import('./_slug_-D42NpbYA.mjs')
   },
   {
     name: "admin-conteudos",
     path: "/admin/conteudos",
     meta: __nuxt_page_meta$9 || {},
-    component: () => import('./conteudos-CfQ_G0we.mjs')
+    component: () => import('./conteudos-BnTofAVT.mjs')
   },
   {
     name: "admin-mensagens",
     path: "/admin/mensagens",
     meta: __nuxt_page_meta$8 || {},
-    component: () => import('./mensagens-ChsFLL3x.mjs')
+    component: () => import('./mensagens-ChVa3WC_.mjs')
   },
   {
     name: "admin-definicoes",
     path: "/admin/definicoes",
     meta: __nuxt_page_meta$7 || {},
-    component: () => import('./definicoes-Cpgx5mmc.mjs')
+    component: () => import('./definicoes-BgrbSsTh.mjs')
   },
   {
     name: "admin-patrocinios",
     path: "/admin/patrocinios",
     meta: __nuxt_page_meta$6 || {},
-    component: () => import('./patrocinios-BzCNJe5R.mjs')
+    component: () => import('./patrocinios-DzV1yMjb.mjs')
   },
   {
     name: "politicas-cookies",
     path: "/politicas/cookies",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./cookies-CrB3xxrw.mjs')
+    component: () => import('./cookies-B3l9yfrc.mjs')
   },
   {
     name: "politicas-servico",
     path: "/politicas/servico",
     meta: __nuxt_page_meta$4 || {},
-    component: () => import('./servico-BLXB9qvv.mjs')
+    component: () => import('./servico-BfoV7m_v.mjs')
   },
   {
     name: "admin-utilizadores",
     path: "/admin/utilizadores",
     meta: __nuxt_page_meta$3 || {},
-    component: () => import('./utilizadores-BW7ypnFm.mjs')
+    component: () => import('./utilizadores-CAUPlJZn.mjs')
   },
   {
     name: "admin-oportunidades",
     path: "/admin/oportunidades",
     meta: __nuxt_page_meta$2 || {},
-    component: () => import('./oportunidades-DcVKqBvZ.mjs')
+    component: () => import('./oportunidades-BPz5sY-V.mjs')
   },
   {
     name: "admin-equipa-tecnica",
     path: "/admin/equipa-tecnica",
     meta: __nuxt_page_meta$1 || {},
-    component: () => import('./equipa-tecnica-DY6hiSfu.mjs')
+    component: () => import('./equipa-tecnica-C_tN2IxJ.mjs')
   },
   {
     name: "politicas-privacidade",
     path: "/politicas/privacidade",
     meta: __nuxt_page_meta || {},
-    component: () => import('./privacidade-D1RjH5w2.mjs')
+    component: () => import('./privacidade-CmpFNrB4.mjs')
   }
 ];
 const validate = /* @__PURE__ */ defineNuxtRouteMiddleware(async (to) => {
@@ -1772,8 +1772,8 @@ const plugin = /* @__PURE__ */ defineNuxtPlugin({
     }
   }
 });
-const LazyIcon = defineAsyncComponent(() => import('./Icon-C6LjpYkG.mjs').then((r) => r["default"] || r.default || r));
-const LazyIconCSS = defineAsyncComponent(() => import('./IconCSS-BUTvNkGs.mjs').then((r) => r["default"] || r.default || r));
+const LazyIcon = defineAsyncComponent(() => import('./Icon-Dk7y8z9o.mjs').then((r) => r["default"] || r.default || r));
+const LazyIconCSS = defineAsyncComponent(() => import('./IconCSS-JjG_ySgi.mjs').then((r) => r["default"] || r.default || r));
 const lazyGlobalComponents = [
   ["Icon", LazyIcon],
   ["IconCSS", LazyIconCSS]
@@ -1817,10 +1817,10 @@ const plugins = [
   robot_meta_server_bRHpso_4KN_Ec3RJzqCvbuvfZsNOeE_4TgpL8dCNuwk
 ];
 const layouts = {
-  "admin-auth": defineAsyncComponent(() => import('./admin-auth-POAnar8w.mjs').then((m) => m.default || m)),
-  admin: defineAsyncComponent(() => import('./admin-CUcABfmA.mjs').then((m) => m.default || m)),
-  blank: defineAsyncComponent(() => import('./blank-JY-ABLdi.mjs').then((m) => m.default || m)),
-  default: defineAsyncComponent(() => import('./default-DcC6jHTa.mjs').then((m) => m.default || m))
+  "admin-auth": defineAsyncComponent(() => import('./admin-auth-BdOTbmrw.mjs').then((m) => m.default || m)),
+  admin: defineAsyncComponent(() => import('./admin-ctbsJ1OO.mjs').then((m) => m.default || m)),
+  blank: defineAsyncComponent(() => import('./blank-IQyux3gc.mjs').then((m) => m.default || m)),
+  default: defineAsyncComponent(() => import('./default-vnAdexKV.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({
@@ -2343,5 +2343,5 @@ let entry;
 }
 const entry_default = ((ssrContext) => entry(ssrContext));
 
-export { F, G, _export_sfc as _, useHead as a, useRuntimeConfig as b, createError as c, _imports_0 as d, entry_default as default, useRouter as e, useAuth as f, useThemeMode as g, encodeRoutePath as h, hashMode as i, useNuxtApp as j, nuxtLinkDefaults as k, useState as l, asyncDataDefaults as m, navigateTo as n, useRequestEvent as o, defineAppConfig as p, resolveRouteObject as r, useRoute as u };
+export { F, G, _export_sfc as _, useHead as a, useRuntimeConfig as b, createError as c, _imports_0 as d, entry_default as default, useRouter as e, useAuth as f, encodeRoutePath as g, hashMode as h, useNuxtApp as i, nuxtLinkDefaults as j, useState as k, asyncDataDefaults as l, useRequestEvent as m, navigateTo as n, defineAppConfig as o, useThemeMode as p, resolveRouteObject as r, useRoute as u };
 //# sourceMappingURL=server.mjs.map

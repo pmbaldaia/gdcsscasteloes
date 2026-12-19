@@ -1,5 +1,4 @@
 <script setup lang="ts">
-const { isDark } = useThemeMode()
 definePageMeta({ layout: "admin-auth" });
 const username = ref("");
 const password = ref("");
@@ -45,7 +44,7 @@ async function submit() {
 </script>
 <template>
   <section class="auth-card">
-    <img :src="isDark ? '/img/logo-natal.webp' : '/img/logowbg.webp'" :class="['brand-logo-original', 'auth-logo', { 'brand-logo-natal': isDark }]" alt="GDCSS Castelões" />
+    <img src="/img/logo-natal.webp" class="brand-logo-original brand-logo-natal auth-logo" alt="GDCSS Castelões" />
     <p class="eyebrow">Área reservada</p>
     <h1>GDCSS Castelões</h1>
     <p>Inicia sessão para gerir os conteúdos do site.</p>

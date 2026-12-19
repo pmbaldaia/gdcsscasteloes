@@ -1,5 +1,4 @@
 <script setup lang="ts">
-const { isDark } = useThemeMode()
 defineProps<{ open?: boolean }>();
 defineEmits<{ close: [] }>();
 const route = useRoute();
@@ -16,9 +15,9 @@ const { groups } = useCmsNavigation();
   <aside class="cms-sidebar" :class="{ 'cms-sidebar--open': open }">
     <NuxtLink to="/admin" class="brand" @click="$emit('close')"
       ><img
-        :src="isDark ? '/img/logo-natal.webp' : '/img/logowbg.webp'"
+        src="/img/logo-natal.webp"
         alt="GDCSS Castelões"
-        :class="['brand-logo-original', 'brand__logo', { 'brand-logo-natal': isDark }]"
+        class="brand-logo-original brand-logo-natal brand__logo"
       /><span class="brand__name">G.D.C.S.S.C.</span></NuxtLink
     >
     <nav class="sidebar-nav" aria-label="Navegação principal">

@@ -25,7 +25,18 @@ export async function useSiteSettings() {
     { default: () => [] },
   )
 
-  const settings = computed(() => data.value?.[0] ?? emptySettings)
+  const settings = computed(() => {
+    const stored = data.value?.[0]
+    if (!stored) return emptySettings
+
+    return {
+      ...emptySettings,
+      ...stored,
+      socialLinks: Array.isArray(stored.socialLinks)
+        ? stored.socialLinks
+        : emptySettings.socialLinks,
+    }
+  })
 
   return { settings, pending, error, refresh }
 }

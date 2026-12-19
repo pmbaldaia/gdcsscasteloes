@@ -3,6 +3,16 @@
     "id": "club",
     "clubName": "GDCSS Castelões",
     "contactEmail": "gdcsscasteloes1984@gmail.com",
+    "socialLinks": [
+      { "platform": "facebook", "label": "Facebook", "url": "https://www.facebook.com/gdcscasteloes/", "visible": true },
+      { "platform": "instagram", "label": "Instagram", "url": "https://www.instagram.com/gdcsscasteloes/", "visible": true },
+      { "platform": "tiktok", "label": "TikTok", "url": "https://www.tiktok.com/@gdcss.casteloes", "visible": true }
+    ],
+    "footerAboutTitle": "Sobre",
+    "footerLinksTitle": "Links Úteis",
+    "footerSocialTitle": "Redes Sociais",
+    "footerContactTitle": "Contacto",
+    "footerAbout": "Nós, enquanto equipa, temos a visão de procurar sempre a vitória e sermos os melhores em tudo o que fazemos. Treinamos com dedicação e foco para alcançar o topo e demonstrar a nossa paixão pelo futebol em cada jogo.",
     "public": true
   }
 ]
