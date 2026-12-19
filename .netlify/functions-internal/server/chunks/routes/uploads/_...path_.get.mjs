@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getRouterParam, c as createError, b as setHeader, e as sendStream } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getRouterParam, c as createError, a as setHeader, e as sendStream } from '../../nitro/nitro.mjs';
 import { ObjectId } from 'mongodb';
 import { g as getMongoDb, a as getGridFsBucket } from '../../_/mongo.mjs';
 import 'node:http';

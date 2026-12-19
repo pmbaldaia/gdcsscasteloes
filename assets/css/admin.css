@@ -3481,6 +3481,12 @@ html.dark .auth-logo {
   opacity: 1 !important;
 }
 
+.cms-shell .brand-logo-natal,
+.auth-shell .brand-logo-natal {
+  object-fit: contain;
+  overflow: visible;
+}
+
 @media (max-width: 620px) {
   html.dark .auth-shell {
     padding: 18px;

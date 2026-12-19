@@ -1,8 +1,8 @@
-import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import { hasInjectionContext, getCurrentInstance, inject, computed, watch, toRef, isRef, getCurrentScope, ref, defineComponent, createElementBlock, shallowRef, provide, cloneVNode, h, defineAsyncComponent, unref, shallowReactive, useSSRContext, createApp, isVNode, createCommentVNode, withCtx, createVNode, onErrorCaptured, onServerPrefetch, resolveDynamicComponent, reactive, effectScope, Suspense, nextTick, mergeProps, Fragment, isReadonly, toRaw, isShallow, isReactive } from 'vue';
-import { c as createError$1, o as parseURL, h as encodePath, q as decodePath, t as hasProtocol, v as isScriptProtocol, w as joinURL, x as withQuery, y as klona, z as sanitizeStatusCode, A as getRequestHeader, B as destr, C as isEqual, D as setCookie, E as getCookie, F as deleteCookie, $ as $fetch$1, G as baseURL, H as defu, I as createHooks } from '../nitro/nitro.mjs';
+import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import { defineComponent, inject, computed, openBlock, createElementBlock, mergeProps, renderSlot, createCommentVNode, watch, toRef, isRef, hasInjectionContext, getCurrentInstance, createElementVNode, ref, getCurrentScope, shallowRef, provide, cloneVNode, h, defineAsyncComponent, unref, shallowReactive, useSSRContext, createApp, isVNode, withCtx, createVNode, onErrorCaptured, onServerPrefetch, resolveDynamicComponent, reactive, effectScope, Suspense, nextTick, Fragment, isReadonly, toRaw, isShallow, isReactive } from 'vue';
+import { c as createError$1, p as publicAssetsURL, o as parseURL, h as encodePath, q as decodePath, t as hasProtocol, v as isScriptProtocol, w as joinURL, x as withQuery, y as klona, z as sanitizeStatusCode, A as getRequestHeader, B as destr, C as isEqual, D as setCookie, E as getCookie, F as deleteCookie, $ as $fetch$1, G as baseURL, H as defu, I as createHooks } from '../nitro/nitro.mjs';
 import { setActivePinia, createPinia, shouldHydrate } from 'pinia';
 import { useRoute as useRoute$1, RouterView, START_LOCATION, createMemoryHistory, createRouter } from 'vue-router';
-import { ssrRenderComponent, ssrRenderSuspense, ssrRenderVNode } from 'vue/server-renderer';
+import { ssrRenderComponent, ssrRenderAttrs, ssrRenderAttr, ssrInterpolate, ssrRenderSuspense, ssrRenderVNode } from 'vue/server-renderer';
 import { u as useHead$1, h as headSymbol } from '../routes/renderer.mjs';
 import 'node:http';
 import 'node:https';
@@ -1004,37 +1004,37 @@ const _routes = [
     name: "index",
     path: "/",
     meta: __nuxt_page_meta$B || {},
-    component: () => import('./index-BiIc0gTS.mjs')
+    component: () => import('./index-DnwcJ3W9.mjs')
   },
   {
     name: "sobre",
     path: "/sobre",
     meta: __nuxt_page_meta$A || {},
-    component: () => import('./sobre-CKoM9h3P.mjs')
+    component: () => import('./sobre-BaQwY4nN.mjs')
   },
   {
     name: "equipa",
     path: "/equipa",
     meta: __nuxt_page_meta$z || {},
-    component: () => import('./equipa-CKHHjUEI.mjs')
+    component: () => import('./equipa-FAQ8EAOP.mjs')
   },
   {
     name: "galeria",
     path: "/galeria",
     meta: __nuxt_page_meta$y || {},
-    component: () => import('./galeria-DcqHruFf.mjs')
+    component: () => import('./galeria-0kgl_Dc1.mjs')
   },
   {
     name: "all",
     path: "/:all(.*)*",
     meta: __nuxt_page_meta$x || {},
-    component: () => import('./_...all_-EpM30K_K.mjs')
+    component: () => import('./_...all_-DQQbZg2D.mjs')
   },
   {
     name: "contacto",
     path: "/contacto",
     meta: __nuxt_page_meta$w || {},
-    component: () => import('./contacto-DS1Fy81q.mjs')
+    component: () => import('./contacto-11tYymwO.mjs')
   },
   {
     name: "auth-login",
@@ -1046,187 +1046,187 @@ const _routes = [
     name: "calendario",
     path: "/calendario",
     meta: __nuxt_page_meta$u || {},
-    component: () => import('./calendario-FpkAx6OX.mjs')
+    component: () => import('./calendario-Bqs90k5I.mjs')
   },
   {
     name: "manutencao",
     path: "/manutencao",
     meta: __nuxt_page_meta$t || {},
-    component: () => import('./manutencao-BNuTz9Wh.mjs')
+    component: () => import('./manutencao-BGmUBiO1.mjs')
   },
   {
     name: "admin",
     path: "/admin",
     meta: __nuxt_page_meta$s || {},
-    component: () => import('./index-BrwQN8yH.mjs')
+    component: () => import('./index-C2HUUUMO.mjs')
   },
   {
     name: "admin-jogos",
     path: "/admin/jogos",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./jogos-C4al4-4e.mjs')
+    component: () => import('./jogos-DE2HEe2f.mjs')
   },
   {
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$q || {},
-    component: () => import('./login-LB3RXxuO.mjs')
+    component: () => import('./login-B9CWtUF6.mjs')
   },
   {
     name: "admin-media",
     path: "/admin/media",
     meta: __nuxt_page_meta$p || {},
-    component: () => import('./media-BN3lVi5T.mjs')
+    component: () => import('./media-C-COtLqQ.mjs')
   },
   {
     name: "admin-menus",
     path: "/admin/menus",
     meta: __nuxt_page_meta$o || {},
-    component: () => import('./menus-CVwQ0I3K.mjs')
+    component: () => import('./menus-CHepRuid.mjs')
   },
   {
     name: "admin-blocos",
     path: "/admin/blocos",
     meta: __nuxt_page_meta$n || {},
-    component: () => import('./blocos-BrYMdiWW.mjs')
+    component: () => import('./blocos-Bhdp1HKS.mjs')
   },
   {
     name: "admin-perfil",
     path: "/admin/perfil",
     meta: __nuxt_page_meta$m || {},
-    component: () => import('./perfil-Fr9rvSFn.mjs')
+    component: () => import('./perfil-CU5LIMw9.mjs')
   },
   {
     name: "admin-socios",
     path: "/admin/socios",
     meta: __nuxt_page_meta$l || {},
-    component: () => import('./socios-CyDOnQ2n.mjs')
+    component: () => import('./socios-DL6BxW9G.mjs')
   },
   {
     name: "admin-direcao",
     path: "/admin/direcao",
     meta: __nuxt_page_meta$k || {},
-    component: () => import('./direcao-DGT_it4y.mjs')
+    component: () => import('./direcao-DdObEDmd.mjs')
   },
   {
     name: "admin-equipas",
     path: "/admin/equipas",
     meta: __nuxt_page_meta$j || {},
-    component: () => import('./equipas-BwI0fNTY.mjs')
+    component: () => import('./equipas-qjSSZRPN.mjs')
   },
   {
     name: "admin-eventos",
     path: "/admin/eventos",
     meta: __nuxt_page_meta$i || {},
-    component: () => import('./eventos-uFLyWpjq.mjs')
+    component: () => import('./eventos-C5iItAWE.mjs')
   },
   {
     name: "admin-galeria",
     path: "/admin/galeria",
     meta: __nuxt_page_meta$h || {},
-    component: () => import('./galeria-BKo9xeOw.mjs')
+    component: () => import('./galeria-yiWyU2Df.mjs')
   },
   {
     name: "admin-paginas",
     path: "/admin/paginas",
     meta: __nuxt_page_meta$g || {},
-    component: () => import('./paginas-Bq8EXNnD.mjs')
+    component: () => import('./paginas-CI34V9JY.mjs')
   },
   {
     name: "admin-plantel",
     path: "/admin/plantel",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./plantel-B8f3hG2W.mjs')
+    component: () => import('./plantel-G50Y0Hkg.mjs')
   },
   {
     name: "auth-register",
     path: "/auth/register",
     meta: __nuxt_page_meta$e || {},
-    component: () => import('./register-BUiC8r9_.mjs')
+    component: () => import('./register-BfsydmWz.mjs')
   },
   {
     name: "eventos",
     path: "/eventos",
     meta: __nuxt_page_meta$d || {},
-    component: () => import('./index-djtWk9lG.mjs')
+    component: () => import('./index-NHxdGb9l.mjs')
   },
   {
     name: "oportunidades",
     path: "/oportunidades",
     meta: __nuxt_page_meta$c || {},
-    component: () => import('./oportunidades-BQ8PU3uC.mjs')
+    component: () => import('./oportunidades-CENkoNYe.mjs')
   },
   {
     name: "admin-pesquisa",
     path: "/admin/pesquisa",
     meta: __nuxt_page_meta$b || {},
-    component: () => import('./pesquisa-B-bL_DSS.mjs')
+    component: () => import('./pesquisa-D6hzE_ZC.mjs')
   },
   {
     name: "eventos-slug",
     path: "/eventos/:slug()",
     meta: __nuxt_page_meta$a || {},
-    component: () => import('./_slug_-CXU6hOIi.mjs')
+    component: () => import('./_slug_-DhbMf3QC.mjs')
   },
   {
     name: "admin-conteudos",
     path: "/admin/conteudos",
     meta: __nuxt_page_meta$9 || {},
-    component: () => import('./conteudos-L9eTHAOJ.mjs')
+    component: () => import('./conteudos-CfQ_G0we.mjs')
   },
   {
     name: "admin-mensagens",
     path: "/admin/mensagens",
     meta: __nuxt_page_meta$8 || {},
-    component: () => import('./mensagens-BYl90cVM.mjs')
+    component: () => import('./mensagens-ChsFLL3x.mjs')
   },
   {
     name: "admin-definicoes",
     path: "/admin/definicoes",
     meta: __nuxt_page_meta$7 || {},
-    component: () => import('./definicoes-h6er7qaz.mjs')
+    component: () => import('./definicoes-Cpgx5mmc.mjs')
   },
   {
     name: "admin-patrocinios",
     path: "/admin/patrocinios",
     meta: __nuxt_page_meta$6 || {},
-    component: () => import('./patrocinios-13KlG__s.mjs')
+    component: () => import('./patrocinios-BzCNJe5R.mjs')
   },
   {
     name: "politicas-cookies",
     path: "/politicas/cookies",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./cookies-CoPkEIf-.mjs')
+    component: () => import('./cookies-CrB3xxrw.mjs')
   },
   {
     name: "politicas-servico",
     path: "/politicas/servico",
     meta: __nuxt_page_meta$4 || {},
-    component: () => import('./servico-BKSVaDrL.mjs')
+    component: () => import('./servico-BLXB9qvv.mjs')
   },
   {
     name: "admin-utilizadores",
     path: "/admin/utilizadores",
     meta: __nuxt_page_meta$3 || {},
-    component: () => import('./utilizadores-HYpmBtlK.mjs')
+    component: () => import('./utilizadores-BW7ypnFm.mjs')
   },
   {
     name: "admin-oportunidades",
     path: "/admin/oportunidades",
     meta: __nuxt_page_meta$2 || {},
-    component: () => import('./oportunidades-CLpqglDM.mjs')
+    component: () => import('./oportunidades-DcVKqBvZ.mjs')
   },
   {
     name: "admin-equipa-tecnica",
     path: "/admin/equipa-tecnica",
     meta: __nuxt_page_meta$1 || {},
-    component: () => import('./equipa-tecnica-Odj7CbE_.mjs')
+    component: () => import('./equipa-tecnica-DY6hiSfu.mjs')
   },
   {
     name: "politicas-privacidade",
     path: "/politicas/privacidade",
     meta: __nuxt_page_meta || {},
-    component: () => import('./privacidade-BTHULPGU.mjs')
+    component: () => import('./privacidade-D1RjH5w2.mjs')
   }
 ];
 const validate = /* @__PURE__ */ defineNuxtRouteMiddleware(async (to) => {
@@ -1772,8 +1772,8 @@ const plugin = /* @__PURE__ */ defineNuxtPlugin({
     }
   }
 });
-const LazyIcon = defineAsyncComponent(() => import('./Icon-jTnUEsFD.mjs').then((r) => r["default"] || r.default || r));
-const LazyIconCSS = defineAsyncComponent(() => import('./IconCSS-BqvRfPiM.mjs').then((r) => r["default"] || r.default || r));
+const LazyIcon = defineAsyncComponent(() => import('./Icon-C6LjpYkG.mjs').then((r) => r["default"] || r.default || r));
+const LazyIconCSS = defineAsyncComponent(() => import('./IconCSS-BUTvNkGs.mjs').then((r) => r["default"] || r.default || r));
 const lazyGlobalComponents = [
   ["Icon", LazyIcon],
   ["IconCSS", LazyIconCSS]
@@ -1817,11 +1817,10 @@ const plugins = [
   robot_meta_server_bRHpso_4KN_Ec3RJzqCvbuvfZsNOeE_4TgpL8dCNuwk
 ];
 const layouts = {
-  "admin-auth": defineAsyncComponent(() => import('./admin-auth-CSixoLm4.mjs').then((m) => m.default || m)),
-  admin: defineAsyncComponent(() => import('./admin-BJAorMse.mjs').then((m) => m.default || m)),
-  blank: defineAsyncComponent(() => import('./blank-eEvcAoW8.mjs').then((m) => m.default || m)),
-  default: defineAsyncComponent(() => import('./default-CGYGv2tj.mjs').then((m) => m.default || m)),
-  error: defineAsyncComponent(() => import('./error-DuTRn5m4.mjs').then((m) => m.default || m))
+  "admin-auth": defineAsyncComponent(() => import('./admin-auth-POAnar8w.mjs').then((m) => m.default || m)),
+  admin: defineAsyncComponent(() => import('./admin-CUcABfmA.mjs').then((m) => m.default || m)),
+  blank: defineAsyncComponent(() => import('./blank-JY-ABLdi.mjs').then((m) => m.default || m)),
+  default: defineAsyncComponent(() => import('./default-DcC6jHTa.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({
@@ -2133,34 +2132,138 @@ _sfc_main$2.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("app.vue");
   return _sfc_setup$2 ? _sfc_setup$2(props, ctx) : void 0;
 };
-const _sfc_main$1 = {
-  __name: "nuxt-error-page",
-  __ssrInlineRender: true,
+const _imports_0 = publicAssetsURL("/img/bola.svg");
+const V$1 = ["width", "height", "fill", "transform"], f$1 = { key: 0 }, Z = /* @__PURE__ */ createElementVNode("path", { d: "M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm12,191.13V156h20a12,12,0,0,0,0-24H140V112a12,12,0,0,1,12-12h16a12,12,0,0,0,0-24H152a36,36,0,0,0-36,36v20H96a12,12,0,0,0,0,24h20v55.13a84,84,0,1,1,24,0Z" }, null, -1), w$1 = [
+  Z
+], A = { key: 1 }, k$1 = /* @__PURE__ */ createElementVNode("path", {
+  d: "M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z",
+  opacity: "0.2"
+}, null, -1), M$1 = /* @__PURE__ */ createElementVNode("path", { d: "M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z" }, null, -1), x$1 = [
+  k$1,
+  M$1
+], S$1 = { key: 2 }, z$1 = /* @__PURE__ */ createElementVNode("path", { d: "M232,128a104.16,104.16,0,0,1-91.55,103.26,4,4,0,0,1-4.45-4V152h24a8,8,0,0,0,8-8.53,8.17,8.17,0,0,0-8.25-7.47H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,8-8.53A8.17,8.17,0,0,0,167.73,80H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0-8,8.53A8.17,8.17,0,0,0,96.27,152H120v75.28a4,4,0,0,1-4.44,4A104.15,104.15,0,0,1,24.07,124.09c2-54,45.74-97.9,99.78-100A104.12,104.12,0,0,1,232,128Z" }, null, -1), C$1 = [
+  z$1
+], B$1 = { key: 3 }, b$1 = /* @__PURE__ */ createElementVNode("path", { d: "M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm6,191.8V150h26a6,6,0,0,0,0-12H134V112a18,18,0,0,1,18-18h16a6,6,0,0,0,0-12H152a30,30,0,0,0-30,30v26H96a6,6,0,0,0,0,12h26v67.8a90,90,0,1,1,12,0Z" }, null, -1), N$1 = [
+  b$1
+], E$1 = { key: 4 }, P$1 = /* @__PURE__ */ createElementVNode("path", { d: "M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z" }, null, -1), W$1 = [
+  P$1
+], $$1 = { key: 5 }, j$1 = /* @__PURE__ */ createElementVNode("path", { d: "M128,28A100,100,0,1,0,228,128,100.11,100.11,0,0,0,128,28Zm4,191.91V148h28a4,4,0,0,0,0-8H132V112a20,20,0,0,1,20-20h16a4,4,0,0,0,0-8H152a28,28,0,0,0-28,28v28H96a4,4,0,0,0,0,8h28v71.91a92,92,0,1,1,8,0Z" }, null, -1), F$1 = [
+  j$1
+], L$1 = {
+  name: "PhFacebookLogo"
+}, G = /* @__PURE__ */ defineComponent({
+  ...L$1,
   props: {
-    error: Object
+    weight: {
+      type: String
+    },
+    size: {
+      type: [String, Number]
+    },
+    color: {
+      type: String
+    },
+    mirrored: {
+      type: Boolean
+    }
   },
+  setup(r) {
+    const s = r, c = inject("weight", "regular"), d = inject("size", "1em"), _ = inject("color", "currentColor"), u = inject("mirrored", false), a = computed(() => s.weight ?? c), h2 = computed(() => s.size ?? d), p = computed(() => s.color ?? _), v = computed(() => s.mirrored !== void 0 ? s.mirrored ? "scale(-1, 1)" : void 0 : u ? "scale(-1, 1)" : void 0);
+    return (l, q) => (openBlock(), createElementBlock("svg", mergeProps({
+      xmlns: "http://www.w3.org/2000/svg",
+      viewBox: "0 0 256 256",
+      width: h2.value,
+      height: h2.value,
+      fill: p.value,
+      transform: v.value
+    }, l.$attrs), [
+      renderSlot(l.$slots, "default"),
+      a.value === "bold" ? (openBlock(), createElementBlock("g", f$1, w$1)) : a.value === "duotone" ? (openBlock(), createElementBlock("g", A, x$1)) : a.value === "fill" ? (openBlock(), createElementBlock("g", S$1, C$1)) : a.value === "light" ? (openBlock(), createElementBlock("g", B$1, N$1)) : a.value === "regular" ? (openBlock(), createElementBlock("g", E$1, W$1)) : a.value === "thin" ? (openBlock(), createElementBlock("g", $$1, F$1)) : createCommentVNode("", true)
+    ], 16, V$1));
+  }
+});
+const M = ["width", "height", "fill", "transform"], y = { key: 0 }, V = /* @__PURE__ */ createElementVNode("path", { d: "M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,72a24,24,0,1,1,24-24A24,24,0,0,1,128,152ZM176,20H80A60.07,60.07,0,0,0,20,80v96a60.07,60.07,0,0,0,60,60h96a60.07,60.07,0,0,0,60-60V80A60.07,60.07,0,0,0,176,20Zm36,156a36,36,0,0,1-36,36H80a36,36,0,0,1-36-36V80A36,36,0,0,1,80,44h96a36,36,0,0,1,36,36ZM196,76a16,16,0,1,1-16-16A16,16,0,0,1,196,76Z" }, null, -1), f = [
+  V
+], H = { key: 1 }, w = /* @__PURE__ */ createElementVNode("path", {
+  d: "M176,32H80A48,48,0,0,0,32,80v96a48,48,0,0,0,48,48h96a48,48,0,0,0,48-48V80A48,48,0,0,0,176,32ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z",
+  opacity: "0.2"
+}, null, -1), k = /* @__PURE__ */ createElementVNode("path", { d: "M176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm64-84a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z" }, null, -1), x = [
+  w,
+  k
+], S = { key: 2 }, z = /* @__PURE__ */ createElementVNode("path", { d: "M176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24ZM128,176a48,48,0,1,1,48-48A48.05,48.05,0,0,1,128,176Zm60-96a12,12,0,1,1,12-12A12,12,0,0,1,188,80Zm-28,48a32,32,0,1,1-32-32A32,32,0,0,1,160,128Z" }, null, -1), C = [
+  z
+], B = { key: 3 }, N = /* @__PURE__ */ createElementVNode("path", { d: "M128,82a46,46,0,1,0,46,46A46.06,46.06,0,0,0,128,82Zm0,80a34,34,0,1,1,34-34A34,34,0,0,1,128,162ZM176,26H80A54.06,54.06,0,0,0,26,80v96a54.06,54.06,0,0,0,54,54h96a54.06,54.06,0,0,0,54-54V80A54.06,54.06,0,0,0,176,26Zm42,150a42,42,0,0,1-42,42H80a42,42,0,0,1-42-42V80A42,42,0,0,1,80,38h96a42,42,0,0,1,42,42ZM190,76a10,10,0,1,1-10-10A10,10,0,0,1,190,76Z" }, null, -1), b = [
+  N
+], E = { key: 4 }, P = /* @__PURE__ */ createElementVNode("path", { d: "M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z" }, null, -1), W = [
+  P
+], $ = { key: 5 }, j = /* @__PURE__ */ createElementVNode("path", { d: "M128,84a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,84Zm0,80a36,36,0,1,1,36-36A36,36,0,0,1,128,164ZM176,28H80A52.06,52.06,0,0,0,28,80v96a52.06,52.06,0,0,0,52,52h96a52.06,52.06,0,0,0,52-52V80A52.06,52.06,0,0,0,176,28Zm44,148a44.05,44.05,0,0,1-44,44H80a44.05,44.05,0,0,1-44-44V80A44.05,44.05,0,0,1,80,36h96a44.05,44.05,0,0,1,44,44ZM188,76a8,8,0,1,1-8-8A8,8,0,0,1,188,76Z" }, null, -1), I = [
+  j
+], L = {
+  name: "PhInstagramLogo"
+}, F = /* @__PURE__ */ defineComponent({
+  ...L,
+  props: {
+    weight: {
+      type: String
+    },
+    size: {
+      type: [String, Number]
+    },
+    color: {
+      type: String
+    },
+    mirrored: {
+      type: Boolean
+    }
+  },
+  setup(h2) {
+    const s = h2, d = inject("weight", "regular"), c = inject("size", "1em"), _ = inject("color", "currentColor"), A2 = inject("mirrored", false), a = computed(() => s.weight ?? d), l = computed(() => s.size ?? c), m = computed(() => s.color ?? _), Z2 = computed(() => s.mirrored !== void 0 ? s.mirrored ? "scale(-1, 1)" : void 0 : A2 ? "scale(-1, 1)" : void 0);
+    return (r, q) => (openBlock(), createElementBlock("svg", mergeProps({
+      xmlns: "http://www.w3.org/2000/svg",
+      viewBox: "0 0 256 256",
+      width: l.value,
+      height: l.value,
+      fill: m.value,
+      transform: Z2.value
+    }, r.$attrs), [
+      renderSlot(r.$slots, "default"),
+      a.value === "bold" ? (openBlock(), createElementBlock("g", y, f)) : a.value === "duotone" ? (openBlock(), createElementBlock("g", H, x)) : a.value === "fill" ? (openBlock(), createElementBlock("g", S, C)) : a.value === "light" ? (openBlock(), createElementBlock("g", B, b)) : a.value === "regular" ? (openBlock(), createElementBlock("g", E, W)) : a.value === "thin" ? (openBlock(), createElementBlock("g", $, I)) : createCommentVNode("", true)
+    ], 16, M));
+  }
+});
+const _sfc_main$1 = /* @__PURE__ */ defineComponent({
+  __name: "error",
+  __ssrInlineRender: true,
   setup(__props) {
-    const props = __props;
-    const _error = props.error;
-    const status = Number(_error.statusCode || 500);
-    const is404 = status === 404;
-    const statusText = _error.statusMessage ?? (is404 ? "Page Not Found" : "Internal Server Error");
-    const description = _error.message || _error.toString();
-    const stack = void 0;
-    const _Error404 = defineAsyncComponent(() => import('./error-404-KW9NKSAt.mjs'));
-    const _Error = defineAsyncComponent(() => import('./error-500-BUuDLRj1.mjs'));
-    const ErrorTemplate = is404 ? _Error404 : _Error;
+    const error = /* @__PURE__ */ useError();
+    const statusCode = computed(() => error.value?.statusCode || 404);
+    const message = computed(() => error.value?.message || "A página que procuras não existe ou já não está disponível.");
     return (_ctx, _push, _parent, _attrs) => {
-      _push(ssrRenderComponent(unref(ErrorTemplate), mergeProps({ status: unref(status), statusText: unref(statusText), statusCode: unref(status), statusMessage: unref(statusText), description: unref(description), stack: unref(stack) }, _attrs), null, _parent));
+      _push(`<main${ssrRenderAttrs(mergeProps({
+        class: "min-h-screen flex flex-col items-center justify-center text-center px-6 bg-cover bg-center bg-no-repeat relative text-neutral-900",
+        style: { backgroundImage: "url(/campo/campo.webp)" }
+      }, _attrs))} data-v-42c8d603><div class="absolute inset-0 bg-black/50" data-v-42c8d603></div><section class="relative z-10 max-w-md w-full bg-surface/90 backdrop-blur-md rounded-2xl p-8 shadow-lg flex flex-col items-center" data-v-42c8d603><div class="w-28 h-28 md:w-36 md:h-36 animate-bounce mb-6" data-v-42c8d603><img${ssrRenderAttr("src", _imports_0)} alt="Bola de futebol" class="w-full h-full" data-v-42c8d603></div><p class="text-primary-700 text-fluid-hero font-extrabold mb-2" data-v-42c8d603>${ssrInterpolate(unref(statusCode))}</p><h1 class="text-fluid-2xl font-semibold mb-1" data-v-42c8d603>Página fora de jogo!</h1><p class="text-neutral-600 text-fluid-base mb-8 max-w-xs px-4" data-v-42c8d603>${ssrInterpolate(unref(message))}</p><button type="button" class="btn-club-green w-full max-w-xs" data-v-42c8d603>Voltar à página inicial</button><nav class="flex justify-center items-center gap-8 mt-8" aria-label="Redes sociais" data-v-42c8d603><a href="https://www.instagram.com/gdcsscasteloes/" aria-label="Instagram" target="_blank" rel="noopener noreferrer" data-v-42c8d603>`);
+      _push(ssrRenderComponent(unref(F), { class: "w-8 h-8" }, null, _parent));
+      _push(`</a><a href="https://www.facebook.com/gdcscasteloes/" aria-label="Facebook" target="_blank" rel="noopener noreferrer" data-v-42c8d603>`);
+      _push(ssrRenderComponent(unref(G), { class: "w-8 h-8" }, null, _parent));
+      _push(`</a></nav></section></main>`);
     };
   }
+});
+const _export_sfc = (sfc, props) => {
+  const target = sfc.__vccOpts || sfc;
+  for (const [key, val] of props) {
+    target[key] = val;
+  }
+  return target;
 };
 const _sfc_setup$1 = _sfc_main$1.setup;
 _sfc_main$1.setup = (props, ctx) => {
   const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("node_modules/nuxt/dist/app/components/nuxt-error-page.vue");
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("error.vue");
   return _sfc_setup$1 ? _sfc_setup$1(props, ctx) : void 0;
 };
+const ErrorComponent = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-42c8d603"]]);
 const _sfc_main = {
   __name: "nuxt-root",
   __ssrInlineRender: true,
@@ -2200,7 +2303,7 @@ const _sfc_main = {
           if (unref(abortRender)) {
             _push(`<div></div>`);
           } else if (unref(error)) {
-            _push(ssrRenderComponent(unref(_sfc_main$1), { error: unref(error) }, null, _parent));
+            _push(ssrRenderComponent(unref(ErrorComponent), { error: unref(error) }, null, _parent));
           } else if (unref(islandContext)) {
             _push(ssrRenderComponent(unref(IslandRenderer), { context: unref(islandContext) }, null, _parent));
           } else if (unref(SingleRenderer)) {
@@ -2240,5 +2343,5 @@ let entry;
 }
 const entry_default = ((ssrContext) => entry(ssrContext));
 
-export { useRoute as a, useRuntimeConfig as b, createError as c, useRouter as d, entry_default as default, useAuth as e, useThemeMode as f, encodeRoutePath as g, hashMode as h, useNuxtApp as i, nuxtLinkDefaults as j, useState as k, asyncDataDefaults as l, useRequestEvent as m, navigateTo as n, defineAppConfig as o, useError as p, resolveRouteObject as r, useHead as u };
+export { F, G, _export_sfc as _, useHead as a, useRuntimeConfig as b, createError as c, _imports_0 as d, entry_default as default, useRouter as e, useAuth as f, useThemeMode as g, encodeRoutePath as h, hashMode as i, useNuxtApp as j, nuxtLinkDefaults as k, useState as l, asyncDataDefaults as m, navigateTo as n, useRequestEvent as o, defineAppConfig as p, resolveRouteObject as r, useRoute as u };
 //# sourceMappingURL=server.mjs.map

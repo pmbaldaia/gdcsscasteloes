@@ -45,7 +45,7 @@ async function submit() {
 </script>
 <template>
   <section class="auth-card">
-    <img :src="isDark ? '/img/logotipo.webp' : '/img/logowbg.webp'" alt="GDCSS Castelões" class="brand-logo-original auth-logo" />
+    <img :src="isDark ? '/img/logo-natal.webp' : '/img/logowbg.webp'" :class="['brand-logo-original', 'auth-logo', { 'brand-logo-natal': isDark }]" alt="GDCSS Castelões" />
     <p class="eyebrow">Área reservada</p>
     <h1>GDCSS Castelões</h1>
     <p>Inicia sessão para gerir os conteúdos do site.</p>

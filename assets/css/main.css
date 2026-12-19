@@ -1037,6 +1037,12 @@ html:not(.dark) .site-navbar .brand-logo-original {
   forced-color-adjust: none !important;
 }
 
+/* O logo natal está preparado com mais margem interna que o brasão normal. */
+.brand-logo-natal {
+  object-fit: contain;
+  overflow: visible;
+}
+
 /* O hero começa no topo real do viewport, incluindo a área atrás do header. */
 .home-hero__content {
   padding-top: clamp(7rem, 14vh, 10rem);

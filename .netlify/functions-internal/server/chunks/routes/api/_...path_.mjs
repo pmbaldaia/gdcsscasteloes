@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getRouterParam, r as readBody, s as setResponseStatus, c as createError, a as getHeader } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getRouterParam, r as readBody, s as setResponseStatus, a as setHeader, c as createError, b as getHeader } from '../../nitro/nitro.mjs';
 import { g as getMongoDb, a as getGridFsBucket } from '../../_/mongo.mjs';
 import crypto from 'node:crypto';
 import { ObjectId } from 'mongodb';
@@ -45,8 +45,20 @@ async function collectionFor(resource) {
 const clean$1 = (row) => {
   if (!row) return null
   const { _id, ...data } = row;
+  if (data.id === undefined && _id) data.id = String(_id);
   return data
 };
+
+const idFilter = (id) => {
+  const value = String(id);
+  const variants = [{ id: value }];
+  if (/^-?\d+(?:\.\d+)?$/.test(value)) variants.push({ id: Number(value) });
+  if (/^[a-f\d]{24}$/i.test(value)) variants.push({ _id: new ObjectId(value) });
+  return variants.length === 1 ? variants[0] : { $or: variants }
+};
+
+const findByIdValue = async (collection, id) =>
+  collection.findOne(idFilter(id));
 
 function createMongoRepository(resource) {
   return {
@@ -56,7 +68,7 @@ function createMongoRepository(resource) {
     },
     async findById(id) {
       const collection = await collectionFor(resource);
-      return clean$1(await collection.findOne({ id: String(id) }))
+      return clean$1(await findByIdValue(collection, id))
     },
     async create(payload) {
       const collection = await collectionFor(resource);
@@ -67,15 +79,15 @@ function createMongoRepository(resource) {
     },
     async update(id, payload) {
       const collection = await collectionFor(resource);
-      const current = await collection.findOne({ id: String(id) });
+      const current = await findByIdValue(collection, id);
       if (!current) return null
       const { _id, id: ignoredId, entityType: ignoredType, ...safePayload } = payload || {};
-      await collection.updateOne({ id: String(id) }, { $set: { ...safePayload, updatedAt: new Date().toISOString() }, $unset: { entityType: '' } });
-      return clean$1(await collection.findOne({ id: String(id) }))
+      await collection.updateOne(idFilter(id), { $set: { ...safePayload, updatedAt: new Date().toISOString() }, $unset: { entityType: '' } });
+      return clean$1(await findByIdValue(collection, id))
     },
     async remove(id) {
       const collection = await collectionFor(resource);
-      const result = await collection.deleteOne({ id: String(id) });
+      const result = await collection.deleteOne(idFilter(id));
       return result.deletedCount > 0
     },
   }
@@ -300,12 +312,16 @@ const allowed = new Set([
   'application/pdf',
 ]);
 
-const convertibleImages = new Set([
+const resizableImages = new Set([
   'image/jpeg',
   'image/png',
   'image/webp',
-  'image/gif',
 ]);
+
+// Limite suficientemente alto para fotografia e ecrãs atuais, mas evita
+// guardar ficheiros enormes que o site nunca irá apresentar nessa dimensão.
+// Nunca amplia nem recorta: preserva sempre o enquadramento original.
+const MAX_IMAGE_SIDE = 2560;
 
 const safe = (name = 'file') =>
   name.normalize('NFD')
@@ -315,6 +331,46 @@ const safe = (name = 'file') =>
 
 const toBuffer = (value = '') =>
   Buffer.from(String(value).replace(/^data:[^;]+;base64,/, ''), 'base64');
+
+async function optimiseImage(sourceBuffer, sourceMime) {
+  const image = sharp(sourceBuffer, { failOn: 'none' }).rotate();
+  const metadata = await image.metadata();
+
+  const pipeline = image.resize({
+    width: MAX_IMAGE_SIDE,
+    height: MAX_IMAGE_SIDE,
+    fit: 'inside',
+    withoutEnlargement: true,
+    kernel: sharp.kernel.lanczos3,
+  });
+
+  // Mantém o formato enviado. Isto evita alterações visuais desnecessárias,
+  // preserva transparência em PNG/WebP e usa qualidade alta em fotografias.
+  if (sourceMime === 'image/jpeg') {
+    return {
+      buffer: await pipeline.jpeg({ quality: 92, mozjpeg: true }).toBuffer(),
+      mime: sourceMime,
+      width: metadata.width,
+      height: metadata.height,
+    }
+  }
+
+  if (sourceMime === 'image/png') {
+    return {
+      buffer: await pipeline.png({ compressionLevel: 9, adaptiveFiltering: true, palette: false }).toBuffer(),
+      mime: sourceMime,
+      width: metadata.width,
+      height: metadata.height,
+    }
+  }
+
+  return {
+    buffer: await pipeline.webp({ quality: 92, effort: 5 }).toBuffer(),
+    mime: sourceMime,
+    width: metadata.width,
+    height: metadata.height,
+  }
+}
 
 const mediaService = {
   async list(baseUrl = '') {
@@ -348,14 +404,13 @@ const mediaService = {
     let mime = payload.mime;
     let originalName = safe(payload.filename);
 
-    if (convertibleImages.has(payload.mime)) {
+    let dimensions = null;
+    if (resizableImages.has(payload.mime)) {
       try {
-        buffer = await sharp(sourceBuffer, { animated: false })
-          .rotate()
-          .webp({ quality: 84, effort: 4 })
-          .toBuffer();
-        mime = 'image/webp';
-        originalName = originalName.replace(/\.[^.]+$/, '') + '.webp';
+        const processed = await optimiseImage(sourceBuffer, payload.mime);
+        buffer = processed.buffer;
+        mime = processed.mime;
+        dimensions = { width: processed.width, height: processed.height };
       } catch {
         const error = new Error('Não foi possível processar a imagem');
         error.statusCode = 400;
@@ -370,6 +425,8 @@ const mediaService = {
         mime,
         originalMime: payload.mime,
         originalFilename: safe(payload.filename),
+        dimensions,
+        resized: Boolean(dimensions && (dimensions.width > MAX_IMAGE_SIDE || dimensions.height > MAX_IMAGE_SIDE)),
       },
     });
 
@@ -1006,6 +1063,7 @@ const ____path_ = defineEventHandler(async (event) => {
   if (!service || isPublic && !publicResources.has(resource)) fail(404, "Recurso n\xE3o encontrado");
   if (isPublic) {
     if (method !== "GET" || id) fail(405, "M\xE9todo n\xE3o permitido");
+    setHeader(event, "Cache-Control", "no-store, max-age=0");
     return service.listPublic();
   }
   const user = requireAuth(event);

@@ -4563,7 +4563,7 @@ function _expandFromEnv(value) {
 const _inlineRuntimeConfig = {
   "app": {
     "baseURL": "/",
-    "buildId": "3d16bb51-2643-4a22-b8c5-7ee3777e65ed",
+    "buildId": "3d8ca309-80ec-43d7-b2e4-3c8be4d30a51",
     "buildAssetsDir": "/_nuxt/",
     "cdnURL": ""
   },
@@ -8694,5 +8694,5 @@ function getCacheHeaders(url) {
   return {};
 }
 
-export { $fetch$1 as $, getRequestHeader as A, destr as B, isEqual as C, setCookie as D, getCookie as E, deleteCookie as F, baseURL as G, defu as H, createHooks as I, parseQuery as J, withTrailingSlash as K, withoutTrailingSlash as L, defuFn as M, withLeadingSlash as N, encodeParam as O, handler as P, getHeader as a, setHeader as b, createError$1 as c, defineEventHandler as d, sendStream as e, buildAssetsURL as f, getRouterParam as g, encodePath as h, defineRenderHandler as i, getQuery as j, getRouteRules as k, getResponseStatusText as l, getResponseStatus as m, useNitroApp as n, parseURL as o, publicAssetsURL as p, decodePath as q, readBody as r, setResponseStatus as s, hasProtocol as t, useRuntimeConfig as u, isScriptProtocol as v, joinURL as w, withQuery as x, klona as y, sanitizeStatusCode as z };
+export { $fetch$1 as $, getRequestHeader as A, destr as B, isEqual as C, setCookie as D, getCookie as E, deleteCookie as F, baseURL as G, defu as H, createHooks as I, parseQuery as J, withTrailingSlash as K, withoutTrailingSlash as L, defuFn as M, withLeadingSlash as N, encodeParam as O, handler as P, setHeader as a, getHeader as b, createError$1 as c, defineEventHandler as d, sendStream as e, buildAssetsURL as f, getRouterParam as g, encodePath as h, defineRenderHandler as i, getQuery as j, getRouteRules as k, getResponseStatusText as l, getResponseStatus as m, useNitroApp as n, parseURL as o, publicAssetsURL as p, decodePath as q, readBody as r, setResponseStatus as s, hasProtocol as t, useRuntimeConfig as u, isScriptProtocol as v, joinURL as w, withQuery as x, klona as y, sanitizeStatusCode as z };
 //# sourceMappingURL=nitro.mjs.map

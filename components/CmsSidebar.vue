@@ -16,9 +16,9 @@ const { groups } = useCmsNavigation();
   <aside class="cms-sidebar" :class="{ 'cms-sidebar--open': open }">
     <NuxtLink to="/admin" class="brand" @click="$emit('close')"
       ><img
-        :src="isDark ? '/img/logotipo.webp' : '/img/logowbg.webp'"
+        :src="isDark ? '/img/logo-natal.webp' : '/img/logowbg.webp'"
         alt="GDCSS Castelões"
-        class="brand-logo-original brand__logo"
+        :class="['brand-logo-original', 'brand__logo', { 'brand-logo-natal': isDark }]"
       /><span class="brand__name">G.D.C.S.S.C.</span></NuxtLink
     >
     <nav class="sidebar-nav" aria-label="Navegação principal">
